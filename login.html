@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Vibes | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div class="site-header">
+    <div class="continar">
+      <div class="nav">
+        <a class="brand" href="index.html"><span class="accent">Red</span> Vibes</a>
+        <nav>
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="about.html" data-nav="about">About</a>
+          <a href="menu.html" data-nav="menu">Menu</a>
+          <a href="contact.html" data-nav="contact">Contact Us</a>
+          <a href="login.html" data-nav="login" class="active" id="nav-login">Login</a>
+          <a href="admin.html" data-nav="admin" id="nav-admin">Admin</a>
+          <button id="nav-logout" class="link-like" type="button" hidden>Logout</button>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="login">
+    <div class="continar">
+      <div class="form">
+        <h1>Login</h1>
+    
+        <input type="email" placeholder="Email" id="email">
+    
+        <input type="password" placeholder="Password" id="password">
+    
+        <input type="submit" value="Login" id="btn">
+      </div>
+      <div class="footer">
+        <div class="continar">
+          <p>© <span id="year"></span> Red Vibes. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+
+</html>

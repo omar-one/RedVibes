@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Vibes | Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div class="site-header">
+    <div class="continar">
+      <div class="nav">
+        <a class="brand" href="index.html"><span class="accent">Red</span> Vibes</a>
+        <nav>
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="about.html" data-nav="about">About</a>
+          <a href="menu.html" data-nav="menu">Menu</a>
+          <a href="contact.html" data-nav="contact">Contact Us</a>
+          <a href="login.html" data-nav="login" id="nav-login">Login</a>
+          <a href="admin.html" data-nav="admin" class="active" id="nav-admin">Admin</a>
+          <button id="nav-logout" class="link-like" type="button" hidden>Logout</button>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="admin">
+    <div class="continar ">
+      <h1>Admin</h1>
+      <p class="muted">Manage the public menu below. Changes save to your browser.</p>
+
+      <div id="admin-guard" class="card warning" hidden>
+        <p>Access denied. Please <a style="color: var(--main-color);" href="login.html">login</a> as admin.</p>
+      </div>
+
+      <section id="admin-panel" hidden>
+        <form id="menu-form" class="form">
+          
+          <div class="content">
+            <div class="box"><label for="item-name">Item Name</label> <input id="item-name" type="text" required /></div>
+            <div class="box price"><label for="item-price">Price ($)</label><input id="item-price" type="number" step="1" min="0" required /></div>
+            <div class="box"><label for="item-category">Category</label>
+              <select id="item-category">
+                <option value="starters">Starters</option>
+                <option value="mains">Mains</option>
+                <option value="desserts">Desserts</option>
+                <option value="drinks">Drinks</option>
+              </select>
+            </div>
+            <div class="box">
+              <label>Visibility</label>
+              <select id="item-visible">
+                <option value="true">Visible</option>
+                <option value="false">Hidden</option>
+              </select>
+            </div>  
+          </div>
+          <div class="content">  
+            <div class="box">
+              <label for="item-desc">Description</label>
+              <textarea id="item-desc" rows="3" required></textarea>
+            </div>
+            <button class="btn primary" type="submit">Add Item</button>
+          </div>
+        </form>
+
+        <div class="divider"></div>
+
+        <h3>Current <span>Menu</span></h3>
+        <div id="admin-menu-list" class="menu-list"></div>
+      </section>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="continar">
+      <p>© <span id="year"></span> Red Vibes. All rights reserved.</p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+
+</html>
