@@ -12,6 +12,8 @@
     rel="stylesheet">
   <link rel="stylesheet" href="css/all.min.css">
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="images/download.png">
+
 </head>
 
 <body>
@@ -43,10 +45,12 @@
 
       <section id="admin-panel" hidden>
         <form id="menu-form" class="form">
-          
+
           <div class="content">
-            <div class="box"><label for="item-name">Item Name</label> <input id="item-name" type="text" required /></div>
-            <div class="box price"><label for="item-price">Price ($)</label><input id="item-price" type="number" step="1" min="0" required /></div>
+            <div class="box"><label for="item-name">Item Name</label> <input id="item-name" type="text" required />
+            </div>
+            <div class="box price"><label for="item-price">Price ($)</label><input id="item-price" type="number"
+                step="1" min="0" required /></div>
             <div class="box"><label for="item-category">Category</label>
               <select id="item-category">
                 <option value="starters">Starters</option>
@@ -61,9 +65,9 @@
                 <option value="true">Visible</option>
                 <option value="false">Hidden</option>
               </select>
-            </div>  
+            </div>
           </div>
-          <div class="content">  
+          <div class="content">
             <div class="box">
               <label for="item-desc">Description</label>
               <textarea id="item-desc" rows="3" required></textarea>

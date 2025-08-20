@@ -165,20 +165,20 @@ nav a.active {
   font-size: 14px;
   text-decoration: none;
   color: var(--text);
-  /* box-shadow: var(--shadow); */
-  /* transition: .2s ease background, .2s ease border-color, .2s ease transform; */
   transition: 0.3s;
   border: none;
+  cursor: pointer;
 }
 
 .btn.primary {
   background: var(--main-color);
-  /* box-shadow: 0 0 5px 5px var(--main-color-alt); */
+  padding: 15px 30px;
+  font-size: var(--size-text);
+  font-weight: bold;
+
 }
 
 .btn.primary:hover {
-  /* transform: translateY(-1px); */
-  /* background: linear-gradient(180deg, var(--accent-600), var(--accent-700)) */
   box-shadow: 0 0 20px 0.5px #b91c1cb5;
 }
 
@@ -367,12 +367,6 @@ nav a.active {
   color: var(--text-gray);
 }
 
-
-
-
-
-
-
 input:focus,
 textarea:focus,
 select:focus {
@@ -382,7 +376,7 @@ select:focus {
 
 .card.warning {
   border-color: #4a2024;
-  background: linear-gradient(180deg, #161316, #121216)
+  background: linear-gradient(180deg, #161316, #121216);
 }
 
 
@@ -464,10 +458,12 @@ select:focus {
   color: var(--main-color);
   font-weight: bold;
 }
+
 .admin .continar section select:focus {
   border: 1px solid var(--main-color);
   box-shadow: 0 0 20px 4px #a8000080 inset;
 }
+
 .admin .continar section textarea {
   height: 70px;
   border-radius: 8px;
@@ -482,10 +478,12 @@ select:focus {
   color: var(--main-color);
   font-weight: bold;
 }
+
 .admin .continar section textarea:focus {
   border: 1px solid var(--main-color);
   box-shadow: 0 0 20px 4px #a8000080 inset;
 }
+
 .admin .continar section .primary {
   height: 50px;
   border: none;
@@ -517,37 +515,6 @@ select:focus {
   color: var(--text-gray);
   margin-bottom: 60px;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* Menu listing */
 .menu-grid {
